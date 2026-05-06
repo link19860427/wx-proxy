@@ -21,6 +21,4 @@ const server = http.createServer((req, res) => {
   req.on('end', () => proxyReq.end());
 });
 
-server.listen(3000, () => {
-  console.log('Proxy running on port 3000');
-});
+server.listen(3000);
